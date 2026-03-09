@@ -1,0 +1,10 @@
+[
+  {
+    "prompt": "How can I reset my password?",
+    "expected_keywords": ["password", "reset", "account"]
+  },
+  {
+    "prompt": "How can I track my order?",
+    "expected_keywords": ["track", "order", "status"]
+  }
+]
